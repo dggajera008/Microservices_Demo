@@ -8,6 +8,7 @@ public class WeatherForecast
 
     public int TemperatureF => 32 + (int)(TemperatureC / 0.5556);
     
+    // Added Comment for testing
     public string? Summary { get; set; }
     
 }
